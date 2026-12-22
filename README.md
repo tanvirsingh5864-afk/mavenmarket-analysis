@@ -31,4 +31,4 @@ An interactive business intelligence dashboard developed using Microsoft Power B
 - The USA represents the largest geographical market in the displayed country comparison.
 
 ### Dashboard Preview
-![MavenMarket Dashboard](dashboard.png)
+![MavenMarket Dashboard](dashboard1.png)
